@@ -1,0 +1,9 @@
+Metric,Before Cleaning,After Cleaning
+Total Rows,2240,2053
+Columns,29,29
+Missing Values,24,0
+Exact Duplicate Rows,0,0
+Duplicate Customer Profiles,182,0
+Invalid Values,11,0
+Income IQR Outliers,8,7
+Year_Birth IQR Outliers,3,0
